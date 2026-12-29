@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deepotsav | Festival of Lights</title>
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+    <!-- Fireworks animation background -->
+    <canvas id="fireworks"></canvas>
+
+    <main class="container">
+
+        <p class="top-text">
+            प्रकाशस्य आनन्दस्य च महोत्सवः|
+            <br>
+            A CELEBRATION OF LIGHT, HOPE & HAPPINESS
+        </p>
+
+        <div class="diya">🪔</div>
+
+        <h1>शुभ दीपावली!</h1>
+
+        <p class="happy-text">Happy Diwali!</p>
+
+        <p class="message" th:text="${sanskritmessage}"></p>
+
+        <p class="english-message"
+           th:text="${englishmessage}"></p>
+
+        <section class="shloka-section">
+            <p class="shloka" th:text="${sholka}"></p>
+            <p class="meaning" th:text="${translation}"></p>
+        </section>
+
+        <section class="wishes">
+            <p>
+                अस्माकं सर्वेषां जीवनं सुखेन, शान्त्या,
+                समृद्ध्या च परिपूर्णं भवतु।
+            </p>
+
+            <p>
+                May this festival bring peace, prosperity,
+                good health and happiness to every home.
+            </p>
+        </section>
+
+        <button onclick="shareGreeting()">
+            शुभेच्छाः प्रेषयतु | Share Wishes
+        </button>
+
+        <p class="footer-text">
+            ✨ दीपज्योतिः परं ब्रह्म ✨
+        </p>
+
+    </main>
+
+    <script th:src="@{/js/fireworks.js}"></script>
+
+</body>
+</html>

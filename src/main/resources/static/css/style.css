@@ -1,0 +1,409 @@
+
+/* =========================================
+   DEEPOTSAV - FESTIVAL OF LIGHTS
+   Complete CSS Styling
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            #48220f 0%,
+            #28101b 48%,
+            #090910 100%
+        );
+
+    color: #fff0ce;
+    font-family: Georgia, serif;
+}
+
+/* =========================================
+   FIREWORKS BACKGROUND
+========================================= */
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.container {
+    position: relative;
+    z-index: 2;
+
+    min-height: 100vh;
+    width: 100%;
+    max-width: 1100px;
+
+    margin: auto;
+    padding: 35px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+/* =========================================
+   TOP TEXT
+========================================= */
+
+.top-text {
+    color: #e9bd66;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    line-height: 2.2;
+
+    margin-bottom: 30px;
+
+    animation: fadeIn 1.5s ease both;
+}
+
+/* =========================================
+   DIYA ENTRANCE ANIMATION
+========================================= */
+
+.diya {
+    font-size: 95px;
+    margin-bottom: 12px;
+
+    filter: drop-shadow(0 0 20px #ff9d24);
+
+    animation: diyaEntrance 4s ease-in-out both;
+}
+
+@keyframes diyaEntrance {
+
+    0% {
+        opacity: 0;
+        transform: translateY(65px) scale(0.5);
+        filter: drop-shadow(0 0 0 #ff9d24);
+    }
+
+    25% {
+        opacity: 1;
+        transform: translateY(-12px) scale(1.15);
+        filter: drop-shadow(0 0 35px #ff9d24);
+    }
+
+    40% {
+        transform: translateY(0) scale(1);
+    }
+
+    60% {
+        transform: translateY(-8px) scale(1.04);
+    }
+
+    80% {
+        transform: translateY(0) scale(1);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(-4px) scale(1);
+        filter: drop-shadow(0 0 25px #ffb52e);
+    }
+}
+
+/* =========================================
+   SHUBH DIPAVALI GREETING
+========================================= */
+
+h1 {
+    font-size: clamp(42px, 8vw, 78px);
+    color: #ffd778;
+
+    text-shadow:
+        0 0 10px #ff9d24,
+        0 0 30px #ff9d24,
+        0 0 55px #ff7b00;
+
+    margin: 8px 0;
+
+    opacity: 0;
+
+    animation: greetingEntrance 3.5s ease-out 0.5s both;
+}
+
+@keyframes greetingEntrance {
+
+    0% {
+        opacity: 0;
+        transform: translateY(55px) scale(0.8);
+        filter: blur(8px);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(-8px) scale(1.05);
+        filter: blur(0);
+    }
+
+    80% {
+        transform: translateY(3px) scale(0.98);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* =========================================
+   HAPPY DIWALI TEXT
+========================================= */
+
+.happy-text {
+    font-size: 19px;
+    color: #fff1d4;
+    margin: 8px 0 12px;
+
+    animation: fadeIn 2s ease 1.5s both;
+}
+
+/* =========================================
+   MESSAGES
+========================================= */
+
+.message {
+    font-size: 23px;
+    color: #ffe7b0;
+    line-height: 1.8;
+    margin: 8px;
+
+    animation: fadeIn 2s ease 1.8s both;
+}
+
+.english-message {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    color: #e6d4b8;
+    line-height: 1.7;
+    margin: 10px;
+
+    animation: fadeIn 2s ease 2s both;
+}
+
+/* =========================================
+   SHLOKA SECTION
+========================================= */
+
+.shloka-section {
+    margin-top: 15px;
+
+    animation: fadeIn 2s ease 2.2s both;
+}
+
+.shloka {
+    color: #ffd778;
+    font-size: 29px;
+
+    text-shadow: 0 0 15px #ffb52e;
+
+    margin-top: 10px;
+}
+
+.meaning {
+    color: #d8c5a1;
+    font-size: 17px;
+    font-style: italic;
+
+    margin-top: 12px;
+}
+
+/* =========================================
+   WISHES
+========================================= */
+
+.wishes {
+    width: 100%;
+    max-width: 750px;
+
+    margin: 35px auto 0;
+
+    text-align: center;
+
+    font-size: 18px;
+    line-height: 2;
+
+    color: #e9d8ba;
+
+    animation: fadeIn 2s ease 2.5s both;
+}
+
+.wishes p + p {
+    margin-top: 15px;
+}
+
+/* =========================================
+   SHARE BUTTON
+========================================= */
+
+button {
+    margin-top: 35px;
+    padding: 16px 38px;
+
+    border: 1px solid #f2c66b;
+    border-radius: 35px;
+
+    background: linear-gradient(
+        135deg,
+        #f5c66a,
+        #b97922
+    );
+
+    color: #241306;
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 0 15px #ffb52e55;
+
+    animation: fadeIn 2s ease 2.8s both;
+}
+
+button:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 0 30px #ffbd4a;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer-text {
+    margin-top: 35px;
+
+    color: #e9bd66;
+    font-size: 15px;
+    letter-spacing: 2px;
+
+    opacity: 0.85;
+
+    animation: fadeIn 2s ease 3s both;
+}
+
+/* =========================================
+   GENERAL FADE-IN
+========================================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 35px 18px;
+    }
+
+    .top-text {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .diya {
+        font-size: 75px;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    .happy-text {
+        font-size: 17px;
+    }
+
+    .message {
+        font-size: 19px;
+    }
+
+    .english-message {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .shloka {
+        font-size: 23px;
+    }
+
+    .meaning {
+        font-size: 15px;
+    }
+
+    .wishes {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    button {
+        width: 100%;
+        max-width: 350px;
+
+        font-size: 14px;
+        padding: 15px 20px;
+    }
+
+    .footer-text {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
